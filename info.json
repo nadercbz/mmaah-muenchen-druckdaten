@@ -1,0 +1,208 @@
+{
+ "A1_Neon_EatKorean_senkrecht": {
+  "format_mm": [
+   570,
+   2044
+  ],
+  "schrift_mm": [
+   404,
+   1856
+  ],
+  "roehre_m": 10.1,
+  "zuege": 12,
+  "platten": [
+   [
+    490,
+    481
+   ],
+   [
+    490,
+    481
+   ],
+   [
+    490,
+    481
+   ],
+   [
+    490,
+    481
+   ]
+  ]
+ },
+ "A2_Neon_Powerfood_Nordwand": {
+  "format_mm": [
+   2170,
+   680
+  ],
+  "schrift_mm": [
+   1996,
+   382
+  ],
+  "roehre_m": 10.5,
+  "zuege": 12,
+  "platten": [
+   [
+    500,
+    600
+   ],
+   [
+    500,
+    600
+   ],
+   [
+    500,
+    600
+   ],
+   [
+    500,
+    600
+   ]
+  ]
+ },
+ "A3_Neon_Kkulmat_Tresen": {
+  "format_mm": [
+   1000,
+   680
+  ],
+  "schrift_mm": [
+   865,
+   435
+  ],
+  "roehre_m": 7.3,
+  "zuege": 7,
+  "platten": [
+   [
+    920,
+    600
+   ]
+  ]
+ },
+ "B1_Fenster_links_Outline": {
+  "format_mm": [
+   1690,
+   1710
+  ],
+  "motiv_mm": [
+   760,
+   1220
+  ],
+  "ab_oben_mm": 141,
+  "ab_links_mm": 465
+ },
+ "B2_Person_Chicken": {
+  "format_mm": [
+   978,
+   1360
+  ],
+  "motiv_mm": [
+   958,
+   1340
+  ],
+  "dpi_1zu1": 86,
+  "bild_px": [
+   3245,
+   4540
+  ]
+ },
+ "B3_Sprechblase": {
+  "format_mm": [
+   648,
+   411
+  ],
+  "motiv_mm": [
+   624,
+   387
+  ]
+ },
+ "C1_Tresen_Wappen_6_Motive": {
+  "format_mm": [
+   900,
+   900
+  ],
+  "seiten": 6
+ },
+ "C2_Seoul_Outline_Flurwand": {
+  "format_mm": [
+   1248,
+   2560
+  ],
+  "flaeche_mm": [
+   1248,
+   2560
+  ]
+ },
+ "C2_Seoul_Outline_WC_Tuer": {
+  "format_mm": [
+   1184,
+   2560
+  ],
+  "flaeche_mm": [
+   1184,
+   2560
+  ]
+ },
+ "C2_Seoul_Outline_Westwand_Nordnische": {
+  "format_mm": [
+   1987,
+   2560
+  ],
+  "flaeche_mm": [
+   1987,
+   2560
+  ]
+ },
+ "C3_EAT_KOREAN_3D_Lettern": {
+  "format_mm": [
+   610,
+   1230
+  ],
+  "motiv_mm": [
+   570,
+   1190
+  ]
+ },
+ "C4_Meokja_Kuehlschrank": {
+  "format_mm": [
+   631,
+   593
+  ],
+  "motiv_mm": [
+   591,
+   553
+  ]
+ },
+ "C5_Fussmatte": {
+  "format_mm": [
+   780,
+   1220
+  ]
+ },
+ "D1_Logo_Schild_Tuer": {
+  "format_mm": [
+   1907,
+   627
+  ],
+  "motiv_mm": [
+   1867,
+   587
+  ],
+  "korpus_mm": [
+   1789,
+   563
+  ]
+ },
+ "D2_Nasenschild_je_Seite": {
+  "format_mm": [
+   640,
+   590
+  ],
+  "motiv_mm": [
+   600,
+   550
+  ],
+  "schrift_mm": [
+   390,
+   286
+  ]
+ }
+}
